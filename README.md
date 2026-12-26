@@ -1,4 +1,4 @@
-# Pranala standalone
+# Pranala nPanel
 
 Pranala is a small full-screen standalone app with its own Express server. It does not load the nPanel shell or register an nPanel menu. The current package includes chat through an OpenAI-compatible provider, local conversation state, Markdown workspace file reads, and workspace path validation. Additional provider, plugin, MCP, image, and Praconect integrations from nPanel are not part of this first standalone package.
 
