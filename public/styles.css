@@ -1,0 +1,27 @@
+:root { color-scheme: light; --pr-bg:#f8fafc; --pr-panel:#fff; --pr-text:#172033; --pr-muted:#718096; --pr-border:#e2e8f0; --pr-accent:#3459d1; }
+html[data-theme="dark"] { color-scheme:dark; --pr-bg:#10141d; --pr-panel:#171d29; --pr-text:#e8edf7; --pr-muted:#9aa7bb; --pr-border:#2a3445; --pr-accent:#8da7ff; }
+* { box-sizing:border-box; }
+html, body, #pranala-app { width:100%; height:100%; margin:0; }
+body { background:var(--pr-bg); color:var(--pr-text); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+#pranala-app.np-pr-page { display:grid; grid-template-columns:250px minmax(0,1fr); width:100vw; height:100vh; min-height:0; overflow:hidden; background:var(--pr-bg); color:var(--pr-text); }
+#pranala-app .np-pr-sidebar { display:flex; flex-direction:column; gap:18px; padding:22px 16px; border-right:1px solid var(--pr-border); background:var(--pr-panel); }
+#pranala-app .np-pr-brand { display:flex; align-items:center; gap:10px; font-size:20px; font-weight:700; }
+#pranala-app .np-pr-brand img { width:28px; height:28px; }
+#pranala-app .np-pr-new, #pranala-app #send { border:0; border-radius:10px; background:var(--pr-accent); color:white; padding:11px 14px; cursor:pointer; font:inherit; }
+#pranala-app .np-pr-side-note, #pranala-app .np-pr-sidebar footer, #pranala-app .np-pr-footnote { color:var(--pr-muted); font-size:12px; }
+#pranala-app .np-pr-sidebar footer { margin-top:auto; }
+#pranala-app .np-pr-main { display:grid; grid-template-rows:auto minmax(0,1fr) auto auto; min-width:0; min-height:0; padding:0 clamp(16px,5vw,72px) 14px; }
+#pranala-app .np-pr-top { display:flex; align-items:center; justify-content:space-between; min-height:64px; border-bottom:1px solid var(--pr-border); }
+#pranala-app .np-pr-top strong { display:block; font-size:14px; }
+#pranala-app .np-pr-top span { color:var(--pr-muted); font-size:12px; }
+#pranala-app #theme-toggle { border:1px solid var(--pr-border); border-radius:9px; background:var(--pr-panel); color:var(--pr-text); padding:7px 10px; cursor:pointer; }
+#pranala-app .np-pr-messages { width:min(100%,850px); margin:0 auto; padding:24px 4px; overflow:auto; }
+#pranala-app .np-pr-message { margin:0 0 24px; }
+#pranala-app .np-pr-message-label { margin-bottom:5px; color:var(--pr-muted); font-size:12px; font-weight:650; }
+#pranala-app .np-pr-message-body { white-space:pre-wrap; overflow-wrap:anywhere; }
+#pranala-app .np-pr-message-user .np-pr-message-body { padding:12px 15px; border-radius:14px; background:var(--pr-panel); border:1px solid var(--pr-border); }
+#pranala-app .np-pr-composer { display:flex; gap:10px; align-items:flex-end; width:min(100%,850px); margin:0 auto; padding:10px; border:1px solid var(--pr-border); border-radius:16px; background:var(--pr-panel); box-shadow:0 6px 24px #0f172a0a; }
+#pranala-app #prompt { flex:1; min-height:42px; max-height:180px; resize:vertical; border:0; outline:0; background:transparent; color:var(--pr-text); padding:9px; font:inherit; }
+#pranala-app #send:disabled { opacity:.55; cursor:wait; }
+#pranala-app .np-pr-footnote { width:min(100%,850px); margin:7px auto 0; text-align:center; }
+@media (max-width:680px) { #pranala-app.np-pr-page { grid-template-columns:1fr; } #pranala-app .np-pr-sidebar { display:none; } #pranala-app .np-pr-main { padding:0 12px 10px; } }

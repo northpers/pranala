@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Pranala</title>
+  <link rel="icon" href="/image/pranala.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="pranala-app" class="np-pr-page">
+    <aside class="np-pr-sidebar">
+      <div class="np-pr-brand"><img src="/image/pranala.svg" alt=""><span>Pranala</span></div>
+      <button id="new-chat" class="np-pr-new" type="button">＋ Chat baru</button>
+      <div class="np-pr-side-note">Asisten AI standalone</div>
+      <footer>Northperspective<br><small>1.10 · 25B</small></footer>
+    </aside>
+    <main class="np-pr-main">
+      <header class="np-pr-top"><div><strong id="model-label">Pranala</strong><span id="status">Siap</span></div><button id="theme-toggle" type="button" aria-label="Ganti tema">◐</button></header>
+      <section id="messages" class="np-pr-messages" aria-live="polite"></section>
+      <form id="composer" class="np-pr-composer">
+        <textarea id="prompt" rows="1" placeholder="Tulis pesan untuk Pranala…" aria-label="Pesan" required></textarea>
+        <button id="send" type="submit">Kirim</button>
+      </form>
+      <div class="np-pr-footnote">Periksa jawaban AI sebelum menggunakannya.</div>
+    </main>
+  </div>
+  <script>window.PRANALA_API_BASE = __PRANALA_API_BASE__;</script>
+  <script src="/adapter.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
